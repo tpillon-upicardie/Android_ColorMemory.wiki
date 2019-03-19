@@ -3,6 +3,8 @@
 * "AsyncTask" pour GameTask & TimeoutTask
 * factory pour les settings
 * ButtonStyle commun à tous les boutons 
+* Authentification 
 
 A venir : 
+* layouts responsive
 * Multilangue
